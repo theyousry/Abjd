@@ -6,3 +6,4 @@ site images/pexels-photo-326036.jpeg
 *.jpeg
 *.jpeg
 site images/security-protection-anti-virus-software-60504.jpeg
+/site/node_modules/

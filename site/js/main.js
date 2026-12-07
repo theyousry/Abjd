@@ -1,11 +1,22 @@
-$('.send').click(function() {
-  alert("لقد تم ارسال الطلب!! شكرا لك");
+$('.send').on("click", function() {
+  alert(document.documentElement.lang === "en" ? "Your request has been sent. Thank you!" : "لقد تم ارسال الطلب!! شكرا لك");
 });
-$('#nav').affix({
-  offset: {
-    top: $('#heeey').offset().top
-  }
-});
+const headerMarker = document.querySelector('#heeey');
+if (headerMarker) {
+  const updateNavbar = () => document.querySelector('#nav')?.classList.toggle('affix-top', headerMarker.getBoundingClientRect().top > 0);
+  updateNavbar();
+  window.addEventListener('scroll', updateNavbar, { passive: true });
+}
+const animations = document.querySelectorAll('.wow');
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      entry.target.classList.add('animated');
+      observer.unobserve(entry.target);
+    }
+  });
+  animations.forEach(element => observer.observe(element));
+}
 (function ($) {
         $.fn.countTo = function (options) {
             options = options || {};
@@ -90,7 +101,7 @@ $('#nav').affix({
 
 $(document).ready(function(){
 
-        $("#show").click(function(){
+        $("#show").on("click", function(){
             $("#last-row").show();
             $("#show").hide();
         });

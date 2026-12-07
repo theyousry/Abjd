@@ -1,35 +1,35 @@
- $('#les1').click(function () {
+ $('#les1').on("click", function () {
       $('#hyperRedirect').attr('src', 'https://www.youtube.com/embed/mpNyfgXQKvc?rel=0&amp;showinfo=0');
   });
-   $('#les2').click(function () {
+   $('#les2').on("click", function () {
       $('#hyperRedirect').attr('src', 'https://www.youtube.com/embed/v6jWD_VundQ?rel=0&amp;showinfo=0');
   });
 
-   $('#les3').click(function () {
+   $('#les3').on("click", function () {
       $('#hyperRedirect').attr('src', 'https://www.youtube.com/embed/HRWMihkUhjc?rel=0&amp;showinfo=0');
   });
 
-   $('#les4').click(function () {
+   $('#les4').on("click", function () {
       $('#hyperRedirect').attr('src', 'https://www.youtube.com/embed/hGEpfeBoPJo?rel=0&amp;showinfo=0');
   });
 
-   $('#les5').click(function () {
+   $('#les5').on("click", function () {
       $('#hyperRedirect').attr('src', 'https://www.youtube.com/embed/tMqLVmzc4RY?rel=0&amp;showinfo=0');
   });
 
-   $('#les6').click(function () {
+   $('#les6').on("click", function () {
       $('#hyperRedirect').attr('src', 'https://www.youtube.com/embed/-EnAVmnhiw0?rel=0&amp;showinfo=0');
   });
 
-  $('.rating-star').click(function() {
+  $('.rating-star').on("click", function() {
     $(this).parents('.rating').find('.rating-star').removeClass('checked');
     $(this).addClass('checked');
 });
 
-$('.heart').click(function() {
+$('.heart').on("click", function() {
   $(this).parents('.love').find('.heart').removeClass('checked');
   $(this).addClass('fav');
 });
-$('.send').click(function() {
-  alert("لقد تم ارسال الرسالة!! شكراً لك");
+$('.send').on("click", function() {
+  alert(document.documentElement.lang === "en" ? "Your message has been sent. Thank you!" : "لقد تم ارسال الرسالة!! شكراً لك");
 });

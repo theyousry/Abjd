@@ -121,7 +121,7 @@ button:hover {
     .navbar-default .navbar-nav .open .dropdown-menu>li>a
     {
         color: #fff;
-        text-align: right;
+        text-align: start;
         font-size: 18px;
         padding: 9px;
 

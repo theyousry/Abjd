@@ -1,5 +1,5 @@
 $(document).ready(function(){
-$("#login").click(function(){
+$("#login").on("click", function(){
 var email = $("#email").val();
 var password = $("#password").val();
 // Checking for blank fields.

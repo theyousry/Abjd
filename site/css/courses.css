@@ -7,7 +7,7 @@
   margin-top: 135px;
 }
 .courses h3 {
-  text-align: right;
+  text-align: start;
   padding-bottom: 15px;
   font-weight: bold;
 }
@@ -60,7 +60,7 @@
 
 .side-form .side-form-heading {
   color: #2980b9;;
-  text-align: right;
+  text-align: start;
   padding: 10px 5px;
   font-size: 27px;
   font-weight: bolder;
@@ -104,7 +104,7 @@ font-weight: bolder;
   .navbar-default .navbar-nav .open .dropdown-menu>li>a
   {
     color: #fff;
-    text-align: right;
+    text-align: start;
     font-size: 18px;
     padding: 9px;
 
